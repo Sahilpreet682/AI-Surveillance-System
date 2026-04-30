@@ -74,9 +74,9 @@ def open_main_app():
             smtp.login('singhsahilpreet2580@gmail.com', 'ecnj szyz xnfq hwyj')
             smtp.send_message(msg)
 
-    violence_model = YOLO('C:/Users/singh/runs/detect/train-16/weights/best.pt')
+    violence_model = YOLO('models/violence.pt')
     person_model = YOLO('yolov8n.pt')
-    weapon_model = YOLO('C:/Users/singh/runs/detect/train-18/weights/best.pt')
+    weapon_model = YOLO('models/weapon.pt')
 
     def get_center(box):
         x1, y1, x2, y2 = box

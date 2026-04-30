@@ -1,0 +1,7 @@
+yolo_env310/
+__pycache__/
+runs/
+*.pt
+*.zip
+*.json
+.vscode/
